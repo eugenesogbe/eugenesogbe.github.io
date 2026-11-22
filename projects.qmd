@@ -24,4 +24,8 @@ An ongoing study investigating how experiences and perceptions of the urban trav
 
 An ongoing study examining how passengers respond to unexpected public transport service disruptions, with a focus on passenger decision-making, behavioural responses, and coping strategies.
 
+### Public EV Charging Services and Adaptive Travel Behaviour
+
+An ongoing study examining how different conditions of public electric vehicle (EV) charging services relate to users’ adaptive travel behaviour, with a focus on charging-service conditions and users’ travel-related adaptations.
+
 </div>
